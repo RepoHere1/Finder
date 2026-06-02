@@ -1,0 +1,18 @@
+# Ignore everything by default
+*
+
+# Then allow these project folders/files:
+!Finder/
+!*.ps1
+!*.py
+!README.md
+!.gitignore
+!.gitattributes
+
+# Common junk to ignore if it slips under Finder/
+.cache/
+node_modules/
+*.log
+*.tmp
+Desktop.ini
+Thumbs.db
